@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MILITARY TECH — himoya vositalari, kiyimlar, transport va zamonaviy texnologiyalar katalogi.">
+  <title>MILITARY TECH | Zamonaviy harbiy platforma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">M</span><span>MILITARY<span class="accent">TECH</span><small>DEFENSE • EQUIPMENT • INNOVATION</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Menyuni ochish">☰</button>
+  <nav id="nav"><a href="#home">Bosh sahifa</a><a href="#catalog">Katalog</a><a href="#technology">Texnologiyalar</a><a href="#about">Biz haqimizda</a></nav>
+  <div class="head-actions"><button class="btn btn-outline" id="loginOpen">Kirish</button><button class="btn btn-primary" id="registerOpen">Ro‘yxatdan o‘tish</button></div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-grid"></div><div class="hero-content">
+    <div class="eyebrow"><span></span> YANGI AVLOD MUDofAA TEXNOLOGIYALARI</div>
+    <h1>HIMOYA. <em>TEXNOLOGIYA.</em><br>ISHONCH.</h1>
+    <p>Himoya kiyimlari, maxsus jihozlar, transport vositalari va innovatsion yechimlar yagona platformada.</p>
+    <div class="hero-buttons"><a class="btn btn-primary btn-large" href="#catalog">Katalogni ko‘rish <b>↗</b></a><a class="btn btn-glass btn-large" href="#technology">Texnologiyalar</a></div>
+    <div class="hero-stats"><div><b>08</b><span>ASOSIY KATEGORIYA</span></div><div><b>60+</b><span>DEMO MAHSULOT</span></div><div><b>24/7</b><span>ONLAYN MUROJAAT</span></div></div>
+  </div>
+  <div class="hero-visual"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-emblem">MT<span>✦</span></div><div class="visual-label label-top">FIELD SYSTEM / 2026</div><div class="visual-label label-bottom">ADVANCED DEFENSE CONCEPT</div></div>
+  <div class="hero-bottom">SCROLL TO EXPLORE <span>↓</span></div>
+</section>
+
+<section class="trust-strip"><span>INNOVATION FIRST</span><i></i><span>SAFETY & PROTECTION</span><i></i><span>MODERN MOBILITY</span><i></i><span>SMART SYSTEMS</span></section>
+
+<section class="section" id="catalog">
+  <div class="section-head"><div><div class="eyebrow">01 / MAHSULOTLAR</div><h2>MAXSUS <em>KATALOG</em></h2><p>Kerakli kategoriyani tanlang va mahsulotlar bilan tanishing.</p></div><div class="catalog-tools"><label class="searchbox">⌕ <input id="searchInput" placeholder="Mahsulot qidirish..."></label><select id="sortSelect" aria-label="Saralash"><option value="default">Saralash: standart</option><option value="az">Nomi: A–Z</option></select></div></div>
+  <div class="category-row" id="categoryRow">
+    <button class="cat-chip active" data-cat="all">Barchasi</button><button class="cat-chip" data-cat="uniform">Kiyimlar</button><button class="cat-chip" data-cat="protection">Himoya</button><button class="cat-chip" data-cat="training">O‘quv maketlari</button><button class="cat-chip" data-cat="vehicles">Avtomobillar</button><button class="cat-chip" data-cat="air">Samolyot va vertolyot</button><button class="cat-chip" data-cat="tech">Texnologiyalar</button><button class="cat-chip" data-cat="camp">Dala jihozlari</button>
+  </div>
+  <div class="product-grid" id="productGrid"></div>
+  <div class="empty-state" id="emptyState" hidden>Bu so‘rov bo‘yicha mahsulot topilmadi. Boshqa nom bilan qidirib ko‘ring.</div>
+</section>
+
+<section class="feature-section" id="technology"><div class="feature-copy"><div class="eyebrow">02 / INNOVATSIYA</div><h2>KELAJAK<br><em>TEXNOLOGIYALARI</em></h2><p>Vaziyatni kuzatish, aloqa, navigatsiya va xavfsizlikni qo‘llab-quvvatlashga mo‘ljallangan zamonaviy, fuqaroviy va o‘quv texnologiyalari.</p><a class="text-link" href="#catalog">Texnologiyalarni ko‘rish ↗</a></div><div class="feature-cards"><article class="tech-card"><span>01 / DIGITAL</span><div class="tech-icon">⌁</div><h3>Raqamli aloqa</h3><p>O‘quv va favqulodda vaziyatlar uchun aloqa yechimlari.</p></article><article class="tech-card"><span>02 / NAVIGATION</span><div class="tech-icon">◎</div><h3>Navigatsiya</h3><p>Joylashuv va marshrutni ko‘rsatish interfeyslari.</p></article><article class="tech-card"><span>03 / TRAINING</span><div class="tech-icon">◈</div><h3>Simulyatorlar</h3><p>Xavfsiz mashg‘ulotlar uchun virtual o‘quv tizimlari.</p></article><article class="tech-card"><span>04 / SAFETY</span><div class="tech-icon">⬡</div><h3>Himoya monitoringi</h3><p>Jihozlar holatini nazorat qilish konsepsiyalari.</p></article></div></section>
+
+<section class="banner"><div><div class="eyebrow">MAXSUS BUYURTMA</div><h2>KERAKLI JIHOZNI<br><em>TOPA OLMADINGIZMI?</em></h2><p>Demo so‘rov qoldiring — mutaxassislarimiz siz bilan bog‘lanishadi.</p></div><button class="btn btn-primary btn-large" id="customOrder">So‘rov qoldirish ↗</button></section>
+
+<section class="section about" id="about"><div class="eyebrow">03 / PLATFORMAMIZ</div><h2>ANIQLIK VA <em>ISHONCH</em></h2><div class="about-grid"><p>MILITARY TECH — himoya, maxsus kiyim, transport va zamonaviy texnologiyalarni yagona raqamli katalogda jamlovchi demo platforma. Har bir mahsulot sahifasida tavsif, asosiy xususiyatlar va so‘rov yuborish imkoniyati mavjud.</p><div class="about-point"><b>01</b><span>Qulay va tushunarli katalog</span></div><div class="about-point"><b>02</b><span>Har bir mahsulot uchun alohida ma’lumot</span></div><div class="about-point"><b>03</b><span>Responsive va zamonaviy interfeys</span></div></div></section>
+</main>
+
+<footer><a class="brand" href="#"><span class="brand-mark">M</span><span>MILITARY<span class="accent">TECH</span><small>DEFENSE • EQUIPMENT • INNOVATION</small></span></a><p>© 2026 MILITARY TECH. Demo katalog loyihasi.</p><a href="#home">Yuqoriga ↑</a></footer>
+
+<div class="modal" id="productModal" aria-hidden="true"><div class="modal-card product-modal"><button class="close" data-close>×</button><div id="productDetail"></div></div></div>
+<div class="modal" id="authModal" aria-hidden="true"><div class="modal-card auth-card"><button class="close" data-close>×</button><div class="eyebrow">MILITARY TECH ACCOUNT</div><h2 id="authTitle">TIZIMGA KIRISH</h2><form id="authForm"><label>Ism yoki foydalanuvchi nomi<input required placeholder="Ismingiz"></label><label id="emailLabel">Elektron pochta<input type="email" placeholder="name@example.com"></label><label>Parol<input type="password" required minlength="6" placeholder="Kamida 6 ta belgi"></label><button class="btn btn-primary btn-large full" type="submit">Davom etish ↗</button></form><p class="form-switch" id="authSwitch">Hisobingiz yo‘qmi? <button id="switchAuth">Ro‘yxatdan o‘tish</button></p><p class="fine-print">Demo interfeys: ma’lumotlar serverga yuborilmaydi.</p></div></div>
+<div class="modal" id="orderModal" aria-hidden="true"><div class="modal-card auth-card"><button class="close" data-close>×</button><div class="eyebrow">DEMO SO‘ROV</div><h2>BUYURTMA SO‘ROVI</h2><form id="orderForm"><label>Mahsulot<input id="orderProduct" placeholder="Mahsulot nomi" required></label><label>Ism<input required placeholder="Ismingiz"></label><label>Telefon raqam<input type="tel" required placeholder="+998 __ ___ __ __"></label><label>Izoh<textarea rows="3" placeholder="Qo‘shimcha ma’lumot..."></textarea></label><button class="btn btn-primary btn-large full" type="submit">So‘rov yuborish ↗</button></form><p class="fine-print">Bu demo: haqiqiy xarid yoki harbiy buyurtma amalga oshirilmaydi.</p></div></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body></html>
